@@ -9,20 +9,21 @@
 ## 다운로드
 
 <!-- latest-release:start -->
-**최신 버전 [v1.2.7](https://github.com/despild/shadow-com-releases/releases/tag/v1.2.7)**
+**최신 버전 [v1.3.2](https://github.com/despild/shadow-com-releases/releases/tag/v1.3.2)**
 
 | 운영체제 | 설치 파일 | 설치 방법 |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.2.7-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.2.7/Shadow-Com-Setup-1.2.7-x64.exe) | 설치 프로그램을 실행하세요. |
-| macOS 13 이상 · Apple Silicon | [Shadow-Com-1.2.7-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.2.7/Shadow-Com-1.2.7-mac-arm64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
-| macOS 13 이상 · Intel | [Shadow-Com-1.2.7-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.2.7/Shadow-Com-1.2.7-mac-x64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
-| Ubuntu | [shadow-com_1.2.7_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.2.7/shadow-com_1.2.7_amd64.deb) | DEB 패키지를 설치하세요. |
+| Windows | [Shadow-Com-Setup-1.3.2-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/Shadow-Com-Setup-1.3.2-x64.exe) | 설치 프로그램을 실행하세요. |
+| macOS 13 이상 · Apple Silicon | [Shadow-Com-1.3.2-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/Shadow-Com-1.3.2-mac-arm64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
+| macOS 13 이상 · Intel | [Shadow-Com-1.3.2-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/Shadow-Com-1.3.2-mac-x64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
+| Ubuntu | [shadow-com_1.3.2_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/shadow-com_1.3.2_amd64.deb) | DEB 패키지를 설치하세요. |
 
 ### 이번 버전의 변경 사항
 
-- Ubuntu에서는 위젯 설정에서 **앱 키 연결 → Ubuntu 앱 접근성 켜기**를 한 번 누르면 다음 로그인부터 평소처럼 Chrome을 실행할 수 있습니다. 접근성 탭을 매번 열 필요가 없습니다.
-- 작업 중이던 Chrome에서 아직 키가 보이지 않을 때만 새 탭에 `chrome://accessibility/`를 열어 **Native accessibility API support**와 **Web accessibility**를 켜세요. 설정 탭을 닫고 원래 문서에서 계속 입력할 수 있습니다.
-- Ubuntu X11의 새 로그인 세션과 실행 중인 브라우저에서 주소창과 문서 편집 영역의 키 매핑, 비밀번호 입력 보호를 확인했습니다.
+- 악기 모드에서 약 3분간 키보드나 마우스를 사용하지 않으면 캐릭터들이 같은 박자에 맞춰 자동으로 합주합니다. 다시 타이핑하거나 마우스를 움직이면 자동 연주가 바로 멈춥니다. 컴퓨터 모드의 캐릭터는 쉬는 동안 잠듭니다.
+- **배치한 캐릭터 → 악기**에서 캐릭터마다 드럼, 일렉기타, 베이스, 키보드를 고를 수 있습니다. 평소처럼 타이핑하면 캐릭터들이 소리 없이 함께 연주합니다. 악기 모드에서는 입력 글자가 표시되지 않습니다.
+- 키에 따라 드럼의 킥·스네어·클랩·심벌, 기타와 베이스의 줄과 프렛, 키보드의 건반이 달라집니다. 기타와 베이스는 앞발로 넥 아래를 받치고 줄을 짚습니다.
+- 캐릭터의 시선이 마우스를 따라갑니다. 왼쪽 클릭은 고개 숙이기, 오른쪽 클릭은 몸 기울이기, 휠 클릭은 점프입니다. 일렉기타와 베이스는 오른쪽 클릭으로 이펙터 페달도 전환합니다.
 
 [모든 릴리스 보기](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
