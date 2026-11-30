@@ -9,21 +9,20 @@
 ## 다운로드
 
 <!-- latest-release:start -->
-**최신 버전 [v1.3.2](https://github.com/despild/shadow-com-releases/releases/tag/v1.3.2)**
+**최신 버전 [v1.4.0](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.0)**
 
 | 운영체제 | 설치 파일 | 설치 방법 |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.3.2-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/Shadow-Com-Setup-1.3.2-x64.exe) | 설치 프로그램을 실행하세요. |
-| macOS 13 이상 · Apple Silicon | [Shadow-Com-1.3.2-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/Shadow-Com-1.3.2-mac-arm64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
-| macOS 13 이상 · Intel | [Shadow-Com-1.3.2-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/Shadow-Com-1.3.2-mac-x64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
-| Ubuntu | [shadow-com_1.3.2_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/shadow-com_1.3.2_amd64.deb) | DEB 패키지를 설치하세요. |
+| Windows | [Shadow-Com-Setup-1.4.0-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-Setup-1.4.0-x64.exe) | 설치 프로그램을 실행하세요. |
+| macOS 13 이상 · Apple Silicon | [Shadow-Com-1.4.0-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-1.4.0-mac-arm64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
+| macOS 13 이상 · Intel | [Shadow-Com-1.4.0-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-1.4.0-mac-x64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
+| Ubuntu | [shadow-com_1.4.0_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/shadow-com_1.4.0_amd64.deb) | DEB 패키지를 설치하세요. |
 
 ### 이번 버전의 변경 사항
 
-- 악기 모드에서 약 3분간 키보드나 마우스를 사용하지 않으면 캐릭터들이 같은 박자에 맞춰 자동으로 합주합니다. 다시 타이핑하거나 마우스를 움직이면 자동 연주가 바로 멈춥니다. 컴퓨터 모드의 캐릭터는 쉬는 동안 잠듭니다.
-- **배치한 캐릭터 → 악기**에서 캐릭터마다 드럼, 일렉기타, 베이스, 키보드를 고를 수 있습니다. 평소처럼 타이핑하면 캐릭터들이 소리 없이 함께 연주합니다. 악기 모드에서는 입력 글자가 표시되지 않습니다.
-- 키에 따라 드럼의 킥·스네어·클랩·심벌, 기타와 베이스의 줄과 프렛, 키보드의 건반이 달라집니다. 기타와 베이스는 앞발로 넥 아래를 받치고 줄을 짚습니다.
-- 캐릭터의 시선이 마우스를 따라갑니다. 왼쪽 클릭은 고개 숙이기, 오른쪽 클릭은 몸 기울이기, 휠 클릭은 점프입니다. 일렉기타와 베이스는 오른쪽 클릭으로 이펙터 페달도 전환합니다.
+- 레서판다, 해달, 펭귄, 민트 드래곤, 데스크 로봇, 우파루파가 추가됐습니다. 기존 캐릭터를 포함한 10종에서 색상을 바꾸고 모델 표면에 직접 그림을 그릴 수 있습니다.
+- 캐릭터마다 컴퓨터 13종과 악기 9종을 선택할 수 있습니다. 앉은 자세에서 키보드를 누르고, 트럼펫은 취구를 입에 댄 채 양팔로 들어 올립니다. 색소폰과 봉고도 함께 연주할 수 있습니다.
+- 장난감 무기 8종이 키 입력에 반응합니다. 연속 입력으로 동작을 이어 가며 창은 창끝으로 찌르고, 팝 권총·폼 바주카·별빛 블래스터는 발사구에서 이펙트가 나갑니다. 입력을 멈추면 캐릭터가 무기를 손질합니다.
 
 [모든 릴리스 보기](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
