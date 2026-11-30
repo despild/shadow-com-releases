@@ -9,20 +9,20 @@
 ## 다운로드
 
 <!-- latest-release:start -->
-**최신 버전 [v1.4.0](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.0)**
+**최신 버전 [v1.4.1](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.1)**
 
 | 운영체제 | 설치 파일 | 설치 방법 |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.4.0-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-Setup-1.4.0-x64.exe) | 설치 프로그램을 실행하세요. |
-| macOS 13 이상 · Apple Silicon | [Shadow-Com-1.4.0-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-1.4.0-mac-arm64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
-| macOS 13 이상 · Intel | [Shadow-Com-1.4.0-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-1.4.0-mac-x64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
-| Ubuntu | [shadow-com_1.4.0_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/shadow-com_1.4.0_amd64.deb) | DEB 패키지를 설치하세요. |
+| Windows | [Shadow-Com-Setup-1.4.1-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-Setup-1.4.1-x64.exe) | 설치 프로그램을 실행하세요. |
+| macOS 13 이상 · Apple Silicon | [Shadow-Com-1.4.1-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-1.4.1-mac-arm64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
+| macOS 13 이상 · Intel | [Shadow-Com-1.4.1-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-1.4.1-mac-x64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
+| Ubuntu | [shadow-com_1.4.1_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/shadow-com_1.4.1_amd64.deb) | DEB 패키지를 설치하세요. |
 
 ### 이번 버전의 변경 사항
 
-- 레서판다, 해달, 펭귄, 민트 드래곤, 데스크 로봇, 우파루파가 추가됐습니다. 기존 캐릭터를 포함한 10종에서 색상을 바꾸고 모델 표면에 직접 그림을 그릴 수 있습니다.
-- 캐릭터마다 컴퓨터 13종과 악기 9종을 선택할 수 있습니다. 앉은 자세에서 키보드를 누르고, 트럼펫은 취구를 입에 댄 채 양팔로 들어 올립니다. 색소폰과 봉고도 함께 연주할 수 있습니다.
-- 장난감 무기 8종이 키 입력에 반응합니다. 연속 입력으로 동작을 이어 가며 창은 창끝으로 찌르고, 팝 권총·폼 바주카·별빛 블래스터는 발사구에서 이펙트가 나갑니다. 입력을 멈추면 캐릭터가 무기를 손질합니다.
+- 배치한 캐릭터에서 캐릭터를 고른 뒤 캐릭터와 장비 모드를 ‘클래식 (1.3.2)’으로 바꾸면 원래의 고양이·강아지·티라노·문어, 컴퓨터 11종, 악기 4종을 다시 사용할 수 있습니다.
+- 캐릭터별로 현재 모드와 클래식 모드를 함께 사용할 수 있습니다. 각 모드에서 선택한 캐릭터, 장비와 몸 색상은 모드를 바꾸거나 앱을 다시 열어도 복원됩니다.
+- 기사의 검과 초승달 도끼의 손잡이와 날 방향을 조정했습니다. 위젯의 기본 시점에서도 검의 넓은 면과 도끼의 바깥쪽 곡선 날이 보이고, 공격 효과가 움직이는 날끝을 따라갑니다.
 
 [모든 릴리스 보기](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
