@@ -35,5 +35,22 @@
       "起動中のChromeでまだキーが表示されない場合は、新しいタブで `chrome://accessibility/` を開き、**Native accessibility API support** と **Web accessibility** をオンにします。そのタブを閉じて元の文書で作業を続けられます。",
       "Ubuntu X11の新しいログインセッションと起動中のブラウザーで、アドレスバーと文書編集欄のキーマッピング、パスワード入力時の保護を確認しました。"
     ]
+  },
+  "v1.4.0": {
+    "ko": [
+      "레서판다, 해달, 펭귄, 민트 드래곤, 데스크 로봇, 우파루파가 추가됐습니다. 기존 캐릭터를 포함한 10종에서 색상을 바꾸고 모델 표면에 직접 그림을 그릴 수 있습니다.",
+      "캐릭터마다 컴퓨터 13종과 악기 9종을 선택할 수 있습니다. 앉은 자세에서 키보드를 누르고, 트럼펫은 취구를 입에 댄 채 양팔로 들어 올립니다. 색소폰과 봉고도 함께 연주할 수 있습니다.",
+      "장난감 무기 8종이 키 입력에 반응합니다. 연속 입력으로 동작을 이어 가며 창은 창끝으로 찌르고, 팝 권총·폼 바주카·별빛 블래스터는 발사구에서 이펙트가 나갑니다. 입력을 멈추면 캐릭터가 무기를 손질합니다."
+    ],
+    "en": [
+      "Six characters join the cast: a red panda, otter, penguin, mint dragon, desk robot and axolotl. Customize colors and paint directly on any of the ten built-in characters.",
+      "Each character can use 13 computer setups and nine instruments. They sit to reach the keyboard and lift the trumpet with both arms while keeping the mouthpiece at their lips. Saxophone and bongos join the band.",
+      "Eight toy weapons respond to keyboard input. Chain different moves, thrust with the spear, or fire from the tips of the pop pistol, foam launcher and star blaster. When you stop typing, the character tends to the equipped prop."
+    ],
+    "ja": [
+      "レッサーパンダ、ラッコ、ペンギン、ミントドラゴン、デスクロボット、ウーパールーパーが加わりました。既存のキャラクターを含む全10種で色を変えたり、モデルに直接絵を描いたりできます。",
+      "どのキャラクターでも13種類のパソコンと9種類の楽器が使えます。座った姿勢でキーボードに手が届き、トランペットは吹き口を口に当てたまま両腕で持ち上げます。サックスとボンゴも演奏できます。",
+      "8種類のおもちゃの武器がキー入力に反応します。連続入力で技がつながり、槍は穂先で突きます。ポップピストル、フォームランチャー、スターブラスターのエフェクトは発射口から出ます。入力を休むとキャラクターが武器を手入れします。"
+    ]
   }
 }
