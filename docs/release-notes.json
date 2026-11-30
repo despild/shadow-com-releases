@@ -1,16 +1,19 @@
 {
-  "v1.3.0": {
+  "v1.3.1": {
     "ko": [
+      "악기 모드에서 약 3분간 키보드나 마우스를 사용하지 않으면 캐릭터들이 같은 박자에 맞춰 자동으로 합주합니다. 다시 타이핑하거나 마우스를 움직이면 자동 연주가 바로 멈춥니다. 컴퓨터 모드의 캐릭터는 쉬는 동안 잠듭니다.",
       "**배치한 캐릭터 → 악기**에서 캐릭터마다 드럼, 일렉기타, 베이스, 키보드를 고를 수 있습니다. 평소처럼 타이핑하면 캐릭터들이 소리 없이 함께 연주합니다. 악기 모드에서는 입력 글자가 표시되지 않습니다.",
       "키에 따라 드럼의 킥·스네어·클랩·심벌, 기타와 베이스의 줄과 프렛, 키보드의 건반이 달라집니다. 기타와 베이스는 앞발로 넥 아래를 받치고 줄을 짚습니다.",
       "캐릭터의 시선이 마우스를 따라갑니다. 왼쪽 클릭은 고개 숙이기, 오른쪽 클릭은 몸 기울이기, 휠 클릭은 점프입니다. 일렉기타와 베이스는 오른쪽 클릭으로 이펙터 페달도 전환합니다."
     ],
     "en": [
+      "After about three minutes without keyboard or mouse input, characters with instruments start playing together on a shared beat. Typing or moving the mouse immediately ends the automatic performance. Characters in computer mode sleep when idle.",
       "Open a character under **Placed characters** and choose drums, electric guitar, bass or keyboard under **Instrument**. As you type, your characters play together silently. Instrument mode hides the typed characters.",
       "Each key triggers a drum part, a string and fret, or a piano key. Guitarists and bassists support the neck from below and press the string with the tip of a paw.",
       "Characters follow the mouse with their eyes. Left-click to nod, right-click to lean, or middle-click to jump. Right-click also toggles the effects pedal for electric guitar and bass."
     ],
     "ja": [
+      "キーボードやマウスを約3分間使わないと、楽器を持ったキャラクターたちが同じテンポで合奏を始めます。キーを打つかマウスを動かすと、自動演奏はすぐに止まります。パソコンを使うキャラクターは休憩中に眠ります。",
       "**配置したキャラクター**からキャラクターを選び、**楽器**でドラム・エレキギター・ベース・キーボードを設定できます。いつもどおりに入力すると、キャラクターたちが音を出さずに合奏します。楽器モードでは入力した文字は表示されません。",
       "キーに応じて、ドラムで叩くパーツ、ギターやベースの弦とフレット、キーボードで押す鍵盤が変わります。ギターとベースでは前足でネックを下から支え、足先で弦を押さえます。",
       "キャラクターの視線がマウスを追います。左クリックでうなずき、右クリックで体を傾け、ホイールクリックでジャンプします。エレキギターとベースでは、右クリックでエフェクターも切り替わります。"
