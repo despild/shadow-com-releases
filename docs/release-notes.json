@@ -52,5 +52,22 @@
       "どのキャラクターでも13種類のパソコンと9種類の楽器が使えます。座った姿勢でキーボードに手が届き、トランペットは吹き口を口に当てたまま両腕で持ち上げます。サックスとボンゴも演奏できます。",
       "8種類のおもちゃの武器がキー入力に反応します。連続入力で技がつながり、槍は穂先で突きます。ポップピストル、フォームランチャー、スターブラスターのエフェクトは発射口から出ます。入力を休むとキャラクターが武器を手入れします。"
     ]
+  },
+  "v1.4.1": {
+    "ko": [
+      "배치한 캐릭터에서 캐릭터를 고른 뒤 캐릭터와 장비 모드를 ‘클래식 (1.3.2)’으로 바꾸면 원래의 고양이·강아지·티라노·문어, 컴퓨터 11종, 악기 4종을 다시 사용할 수 있습니다.",
+      "캐릭터별로 현재 모드와 클래식 모드를 함께 사용할 수 있습니다. 각 모드에서 선택한 캐릭터, 장비와 몸 색상은 모드를 바꾸거나 앱을 다시 열어도 복원됩니다.",
+      "기사의 검과 초승달 도끼의 손잡이와 날 방향을 조정했습니다. 위젯의 기본 시점에서도 검의 넓은 면과 도끼의 바깥쪽 곡선 날이 보이고, 공격 효과가 움직이는 날끝을 따라갑니다."
+    ],
+    "en": [
+      "Open a pet in Placed characters and set Character and equipment mode to Classic (1.3.2) to use the original cat, dog, T. rex and octopus, 11 computer setups and four instruments.",
+      "Use Classic for one pet and Current for another. Each mode restores its character, equipment and body color when you switch modes or reopen the app.",
+      "Revised the grips and blade orientations for the knight’s sword and crescent axe. The broad sword face and the axe’s outward-facing curved edge are visible from the default widget camera. Their effects follow the moving edges."
+    ],
+    "ja": [
+      "配置したキャラクターから1体を選び、キャラクターと装備のモードを「クラシック (1.3.2)」にすると、初期のネコ・イヌ・ティラノ・タコと、11種類のパソコン、4種類の楽器が使えます。",
+      "キャラクターごとにクラシックと現行モードを選べます。モード切り替え後やアプリの再起動後も、各モードのキャラクター、装備、体の色が復元されます。",
+      "騎士の剣と三日月の斧の持ち方と刃の向きを調整しました。標準の視点から剣の広い面と斧の外側の曲線が見え、エフェクトは動く刃先をたどります。"
+    ]
   }
 }
