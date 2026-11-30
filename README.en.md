@@ -9,21 +9,20 @@ A 3D desktop pet that reacts to your keyboard and mouse. Choose a cat, dog, T. r
 ## Download
 
 <!-- latest-release:start -->
-**Latest version [v1.3.2](https://github.com/despild/shadow-com-releases/releases/tag/v1.3.2)**
+**Latest version [v1.4.0](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.0)**
 
 | Platform | Download | Installation |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.3.2-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/Shadow-Com-Setup-1.3.2-x64.exe) | Run the installer. |
-| macOS 13 or later · Apple Silicon | [Shadow-Com-1.3.2-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/Shadow-Com-1.3.2-mac-arm64.zip) | Unzip and move the app to Applications. |
-| macOS 13 or later · Intel | [Shadow-Com-1.3.2-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/Shadow-Com-1.3.2-mac-x64.zip) | Unzip and move the app to Applications. |
-| Ubuntu | [shadow-com_1.3.2_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/shadow-com_1.3.2_amd64.deb) | Install the DEB package. |
+| Windows | [Shadow-Com-Setup-1.4.0-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-Setup-1.4.0-x64.exe) | Run the installer. |
+| macOS 13 or later · Apple Silicon | [Shadow-Com-1.4.0-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-1.4.0-mac-arm64.zip) | Unzip and move the app to Applications. |
+| macOS 13 or later · Intel | [Shadow-Com-1.4.0-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-1.4.0-mac-x64.zip) | Unzip and move the app to Applications. |
+| Ubuntu | [shadow-com_1.4.0_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/shadow-com_1.4.0_amd64.deb) | Install the DEB package. |
 
 ### What’s new
 
-- After about three minutes without keyboard or mouse input, characters with instruments start playing together on a shared beat. Typing or moving the mouse immediately ends the automatic performance. Characters in computer mode sleep when idle.
-- Open a character under **Placed characters** and choose drums, electric guitar, bass or keyboard under **Instrument**. As you type, your characters play together silently. Instrument mode hides the typed characters.
-- Each key triggers a drum part, a string and fret, or a piano key. Guitarists and bassists support the neck from below and press the string with the tip of a paw.
-- Characters follow the mouse with their eyes. Left-click to nod, right-click to lean, or middle-click to jump. Right-click also toggles the effects pedal for electric guitar and bass.
+- Six characters join the cast: a red panda, otter, penguin, mint dragon, desk robot and axolotl. Customize colors and paint directly on any of the ten built-in characters.
+- Each character can use 13 computer setups and nine instruments. They sit to reach the keyboard and lift the trumpet with both arms while keeping the mouthpiece at their lips. Saxophone and bongos join the band.
+- Eight toy weapons respond to keyboard input. Chain different moves, thrust with the spear, or fire from the tips of the pop pistol, foam launcher and star blaster. When you stop typing, the character tends to the equipped prop.
 
 [All releases](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
