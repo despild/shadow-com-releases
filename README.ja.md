@@ -9,21 +9,20 @@
 ## ダウンロード
 
 <!-- latest-release:start -->
-**最新バージョン [v1.3.2](https://github.com/despild/shadow-com-releases/releases/tag/v1.3.2)**
+**最新バージョン [v1.4.0](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.0)**
 
 | OS | ダウンロード | インストール方法 |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.3.2-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/Shadow-Com-Setup-1.3.2-x64.exe) | インストーラーを実行します。 |
-| macOS 13以降 · Apple Silicon | [Shadow-Com-1.3.2-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/Shadow-Com-1.3.2-mac-arm64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
-| macOS 13以降 · Intel | [Shadow-Com-1.3.2-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/Shadow-Com-1.3.2-mac-x64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
-| Ubuntu | [shadow-com_1.3.2_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/shadow-com_1.3.2_amd64.deb) | DEBパッケージをインストールします。 |
+| Windows | [Shadow-Com-Setup-1.4.0-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-Setup-1.4.0-x64.exe) | インストーラーを実行します。 |
+| macOS 13以降 · Apple Silicon | [Shadow-Com-1.4.0-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-1.4.0-mac-arm64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
+| macOS 13以降 · Intel | [Shadow-Com-1.4.0-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-1.4.0-mac-x64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
+| Ubuntu | [shadow-com_1.4.0_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/shadow-com_1.4.0_amd64.deb) | DEBパッケージをインストールします。 |
 
 ### このバージョンの変更点
 
-- キーボードやマウスを約3分間使わないと、楽器を持ったキャラクターたちが同じテンポで合奏を始めます。キーを打つかマウスを動かすと、自動演奏はすぐに止まります。パソコンを使うキャラクターは休憩中に眠ります。
-- **配置したキャラクター**からキャラクターを選び、**楽器**でドラム・エレキギター・ベース・キーボードを設定できます。いつもどおりに入力すると、キャラクターたちが音を出さずに合奏します。楽器モードでは入力した文字は表示されません。
-- キーに応じて、ドラムで叩くパーツ、ギターやベースの弦とフレット、キーボードで押す鍵盤が変わります。ギターとベースでは前足でネックを下から支え、足先で弦を押さえます。
-- キャラクターの視線がマウスを追います。左クリックでうなずき、右クリックで体を傾け、ホイールクリックでジャンプします。エレキギターとベースでは、右クリックでエフェクターも切り替わります。
+- レッサーパンダ、ラッコ、ペンギン、ミントドラゴン、デスクロボット、ウーパールーパーが加わりました。既存のキャラクターを含む全10種で色を変えたり、モデルに直接絵を描いたりできます。
+- どのキャラクターでも13種類のパソコンと9種類の楽器が使えます。座った姿勢でキーボードに手が届き、トランペットは吹き口を口に当てたまま両腕で持ち上げます。サックスとボンゴも演奏できます。
+- 8種類のおもちゃの武器がキー入力に反応します。連続入力で技がつながり、槍は穂先で突きます。ポップピストル、フォームランチャー、スターブラスターのエフェクトは発射口から出ます。入力を休むとキャラクターが武器を手入れします。
 
 [すべてのリリースを見る](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
