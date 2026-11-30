@@ -9,20 +9,20 @@ A 3D desktop pet that reacts to your keyboard and mouse. Choose a cat, dog, T. r
 ## Download
 
 <!-- latest-release:start -->
-**Latest version [v1.4.0](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.0)**
+**Latest version [v1.4.1](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.1)**
 
 | Platform | Download | Installation |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.4.0-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-Setup-1.4.0-x64.exe) | Run the installer. |
-| macOS 13 or later · Apple Silicon | [Shadow-Com-1.4.0-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-1.4.0-mac-arm64.zip) | Unzip and move the app to Applications. |
-| macOS 13 or later · Intel | [Shadow-Com-1.4.0-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-1.4.0-mac-x64.zip) | Unzip and move the app to Applications. |
-| Ubuntu | [shadow-com_1.4.0_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/shadow-com_1.4.0_amd64.deb) | Install the DEB package. |
+| Windows | [Shadow-Com-Setup-1.4.1-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-Setup-1.4.1-x64.exe) | Run the installer. |
+| macOS 13 or later · Apple Silicon | [Shadow-Com-1.4.1-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-1.4.1-mac-arm64.zip) | Unzip and move the app to Applications. |
+| macOS 13 or later · Intel | [Shadow-Com-1.4.1-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-1.4.1-mac-x64.zip) | Unzip and move the app to Applications. |
+| Ubuntu | [shadow-com_1.4.1_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/shadow-com_1.4.1_amd64.deb) | Install the DEB package. |
 
 ### What’s new
 
-- Six characters join the cast: a red panda, otter, penguin, mint dragon, desk robot and axolotl. Customize colors and paint directly on any of the ten built-in characters.
-- Each character can use 13 computer setups and nine instruments. They sit to reach the keyboard and lift the trumpet with both arms while keeping the mouthpiece at their lips. Saxophone and bongos join the band.
-- Eight toy weapons respond to keyboard input. Chain different moves, thrust with the spear, or fire from the tips of the pop pistol, foam launcher and star blaster. When you stop typing, the character tends to the equipped prop.
+- Open a pet in Placed characters and set Character and equipment mode to Classic (1.3.2) to use the original cat, dog, T. rex and octopus, 11 computer setups and four instruments.
+- Use Classic for one pet and Current for another. Each mode restores its character, equipment and body color when you switch modes or reopen the app.
+- Revised the grips and blade orientations for the knight’s sword and crescent axe. The broad sword face and the axe’s outward-facing curved edge are visible from the default widget camera. Their effects follow the moving edges.
 
 [All releases](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
