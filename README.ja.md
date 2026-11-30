@@ -9,20 +9,20 @@
 ## ダウンロード
 
 <!-- latest-release:start -->
-**最新バージョン [v1.4.0](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.0)**
+**最新バージョン [v1.4.1](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.1)**
 
 | OS | ダウンロード | インストール方法 |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.4.0-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-Setup-1.4.0-x64.exe) | インストーラーを実行します。 |
-| macOS 13以降 · Apple Silicon | [Shadow-Com-1.4.0-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-1.4.0-mac-arm64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
-| macOS 13以降 · Intel | [Shadow-Com-1.4.0-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/Shadow-Com-1.4.0-mac-x64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
-| Ubuntu | [shadow-com_1.4.0_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.0/shadow-com_1.4.0_amd64.deb) | DEBパッケージをインストールします。 |
+| Windows | [Shadow-Com-Setup-1.4.1-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-Setup-1.4.1-x64.exe) | インストーラーを実行します。 |
+| macOS 13以降 · Apple Silicon | [Shadow-Com-1.4.1-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-1.4.1-mac-arm64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
+| macOS 13以降 · Intel | [Shadow-Com-1.4.1-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-1.4.1-mac-x64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
+| Ubuntu | [shadow-com_1.4.1_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/shadow-com_1.4.1_amd64.deb) | DEBパッケージをインストールします。 |
 
 ### このバージョンの変更点
 
-- レッサーパンダ、ラッコ、ペンギン、ミントドラゴン、デスクロボット、ウーパールーパーが加わりました。既存のキャラクターを含む全10種で色を変えたり、モデルに直接絵を描いたりできます。
-- どのキャラクターでも13種類のパソコンと9種類の楽器が使えます。座った姿勢でキーボードに手が届き、トランペットは吹き口を口に当てたまま両腕で持ち上げます。サックスとボンゴも演奏できます。
-- 8種類のおもちゃの武器がキー入力に反応します。連続入力で技がつながり、槍は穂先で突きます。ポップピストル、フォームランチャー、スターブラスターのエフェクトは発射口から出ます。入力を休むとキャラクターが武器を手入れします。
+- 配置したキャラクターから1体を選び、キャラクターと装備のモードを「クラシック (1.3.2)」にすると、初期のネコ・イヌ・ティラノ・タコと、11種類のパソコン、4種類の楽器が使えます。
+- キャラクターごとにクラシックと現行モードを選べます。モード切り替え後やアプリの再起動後も、各モードのキャラクター、装備、体の色が復元されます。
+- 騎士の剣と三日月の斧の持ち方と刃の向きを調整しました。標準の視点から剣の広い面と斧の外側の曲線が見え、エフェクトは動く刃先をたどります。
 
 [すべてのリリースを見る](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
