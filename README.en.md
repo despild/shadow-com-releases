@@ -9,20 +9,21 @@ A 3D desktop pet that reacts to your keyboard and mouse. Choose a cat, dog, T. r
 ## Download
 
 <!-- latest-release:start -->
-**Latest version [v1.2.7](https://github.com/despild/shadow-com-releases/releases/tag/v1.2.7)**
+**Latest version [v1.3.2](https://github.com/despild/shadow-com-releases/releases/tag/v1.3.2)**
 
 | Platform | Download | Installation |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.2.7-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.2.7/Shadow-Com-Setup-1.2.7-x64.exe) | Run the installer. |
-| macOS 13 or later · Apple Silicon | [Shadow-Com-1.2.7-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.2.7/Shadow-Com-1.2.7-mac-arm64.zip) | Unzip and move the app to Applications. |
-| macOS 13 or later · Intel | [Shadow-Com-1.2.7-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.2.7/Shadow-Com-1.2.7-mac-x64.zip) | Unzip and move the app to Applications. |
-| Ubuntu | [shadow-com_1.2.7_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.2.7/shadow-com_1.2.7_amd64.deb) | Install the DEB package. |
+| Windows | [Shadow-Com-Setup-1.3.2-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/Shadow-Com-Setup-1.3.2-x64.exe) | Run the installer. |
+| macOS 13 or later · Apple Silicon | [Shadow-Com-1.3.2-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/Shadow-Com-1.3.2-mac-arm64.zip) | Unzip and move the app to Applications. |
+| macOS 13 or later · Intel | [Shadow-Com-1.3.2-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/Shadow-Com-1.3.2-mac-x64.zip) | Unzip and move the app to Applications. |
+| Ubuntu | [shadow-com_1.3.2_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.3.2/shadow-com_1.3.2_amd64.deb) | Install the DEB package. |
 
 ### What’s new
 
-- On Ubuntu, select **App key connections → Enable Ubuntu app accessibility** once. From your next login, you can open Chrome normally.
-- If keys still do not appear in a Chrome window you already had open, visit `chrome://accessibility/` in a new tab and enable **Native accessibility API support** and **Web accessibility**. You can close the tab and keep working in your document.
-- On Ubuntu X11, address-bar and document key mapping and password-field protection were verified in a fresh login session and in an already running browser.
+- After about three minutes without keyboard or mouse input, characters with instruments start playing together on a shared beat. Typing or moving the mouse immediately ends the automatic performance. Characters in computer mode sleep when idle.
+- Open a character under **Placed characters** and choose drums, electric guitar, bass or keyboard under **Instrument**. As you type, your characters play together silently. Instrument mode hides the typed characters.
+- Each key triggers a drum part, a string and fret, or a piano key. Guitarists and bassists support the neck from below and press the string with the tip of a paw.
+- Characters follow the mouse with their eyes. Left-click to nod, right-click to lean, or middle-click to jump. Right-click also toggles the effects pedal for electric guitar and bass.
 
 [All releases](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
