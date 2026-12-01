@@ -9,22 +9,20 @@ A 3D desktop pet that reacts to your keyboard and mouse. Choose a cat, dog, T. r
 ## Download
 
 <!-- latest-release:start -->
-**Latest version [v1.4.2](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.2)**
+**Latest version [v1.4.3](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.3)**
 
 | Platform | Download | Installation |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.4.2-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-Setup-1.4.2-x64.exe) | Run the installer. |
-| macOS 13 or later · Apple Silicon | [Shadow-Com-1.4.2-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-1.4.2-mac-arm64.zip) | Unzip and move the app to Applications. |
-| macOS 13 or later · Intel | [Shadow-Com-1.4.2-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-1.4.2-mac-x64.zip) | Unzip and move the app to Applications. |
-| Ubuntu | [shadow-com_1.4.2_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/shadow-com_1.4.2_amd64.deb) | Install the DEB package. |
+| Windows | [Shadow-Com-Setup-1.4.3-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-Setup-1.4.3-x64.exe) | Run the installer. |
+| macOS 13 or later · Apple Silicon | [Shadow-Com-1.4.3-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-1.4.3-mac-arm64.zip) | Unzip and move the app to Applications. |
+| macOS 13 or later · Intel | [Shadow-Com-1.4.3-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-1.4.3-mac-x64.zip) | Unzip and move the app to Applications. |
+| Ubuntu | [shadow-com_1.4.3_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/shadow-com_1.4.3_amd64.deb) | Install the DEB package. |
 
 ### What’s new
 
-- The light blade now extends from a metal hilt as a cylindrical beam with a white core. Choose Blade color under Equipment to set the blade and trail color for each pet.
-- Type or move the mouse to ignite and swing the blade. After three idle seconds the blade retracts into its hilt. The next input ignites it again.
-- All eight weapon props track the cursor. The hand and prop adjust together to clear the body. Click to thrust with the spear, raise the shield or fire a shot.
-- The axe rests with its cutting edge facing forward. With the sword or axe, W cuts vertically, A and D horizontally, and Q and E on opposite diagonals. Repeated clicks cycle through the four cuts.
-- The settings window shows the running app version in its footer.
+- All ten built-in characters in current mode now change posture with their equipment. They sit at the computer, drums, keyboard and bongos, and stand for weapon props, guitars, basses, wind instruments and vibraphone. The octopus braces on three tentacles.
+- The desk robot now has separate soles, each bound to its own ankle. A gap remains visible between the feet while standing to play or holding a weapon prop.
+- Guitar and bass placement has been adjusted to keep the hands on the strings while standing.
 
 [All releases](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
