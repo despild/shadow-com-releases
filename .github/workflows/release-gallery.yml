@@ -1,0 +1,72 @@
+name: Attach service screenshots
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Published release tag
+        required: true
+        type: string
+
+permissions:
+  contents: write
+concurrency:
+  group: gallery-${{ github.event.release.tag_name || inputs.tag }}
+  cancel-in-progress: false
+
+jobs:
+  gallery:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v8
+        env:
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        with:
+          script: |
+            const crypto = require('node:crypto');
+            const {owner, repo} = context.repo;
+            const tag = process.env.TAG;
+            const getRelease = async () => (await github.rest.repos.getReleaseByTag({owner, repo, tag})).data;
+            const release = await getRelease();
+            if (release.draft || release.prerelease) return;
+            const branch = context.payload.repository.default_branch;
+            const marker = /<!-- service-gallery:start ([a-f0-9]{40}) -->[\s\S]*?<!-- service-gallery:end -->/;
+            const ref = release.body?.match(marker)?.[1] ||
+              (await github.rest.repos.getBranch({owner, repo, branch})).data.commit.sha;
+            const read = async path => {
+              const {data} = await github.rest.repos.getContent({owner,repo,path,ref});
+              if (data.encoding !== 'base64') throw Error('Expected a small file at '+path);
+              return Buffer.from(data.content, 'base64');
+            };
+            const gallery = JSON.parse(await read('docs/release-gallery.json'));
+            const lines = ['<!-- service-gallery:start '+ref+' -->','## Shadow Com 사용 모습','',gallery.intro,''];
+            for (const {file,heading,caption,alt} of gallery.images) {
+              if (!/^[a-z0-9-]+\.png$/.test(file)) throw Error('Invalid screenshot filename');
+              const path = 'docs/screenshots/service/'+file;
+              const image = await read(path);
+              if (image.readUInt32BE(0) !== 0x89504e47) throw Error('Expected a PNG at '+path);
+              const digest = 'sha256:'+crypto.createHash('sha256').update(image).digest('hex');
+              const name = 'preview-'+file;
+              const existing = release.assets.find(asset => asset.name === name);
+              if (existing) {
+                if (existing.digest !== digest || existing.state !== 'uploaded') throw Error('Unexpected attachment '+name);
+              } else {
+                const result = await github.rest.repos.uploadReleaseAsset({
+                  owner,repo,release_id:release.id,name,label:heading,data:image,
+                  headers:{'content-type':'image/png','content-length':image.length}
+                });
+                if (result.data.digest !== digest) throw Error('Upload checksum mismatch for '+name);
+              }
+              lines.push('### '+heading,'',caption,'','!['+alt+'](https://raw.githubusercontent.com/'+owner+'/'+repo+'/'+ref+'/'+path+')','');
+            }
+            lines.push('<!-- service-gallery:end -->');
+            const block = lines.join('\n');
+            const latest = await getRelease();
+            const original = (latest.body || '').replace(/\r\n/g,'\n');
+            const checksum = original.search(/^#{1,6}\s+SHA[- ]?256\b/im);
+            let body;
+            if (marker.test(original)) body = original.replace(marker, () => block);
+            else if (checksum >= 0) body = original.slice(0,checksum).trimEnd()+'\n\n'+block+'\n\n'+original.slice(checksum);
+            else body = original.trimEnd()+'\n\n'+block;
+            if (body !== original) await github.rest.repos.updateRelease({owner,repo,release_id:release.id,body});

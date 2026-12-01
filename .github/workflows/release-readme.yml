@@ -76,7 +76,9 @@ jobs:
               }
               if (rows.length) lines.push(text.columns, '| --- | --- | --- |', ...rows);
               else lines.push(link(text.downloads, release.html_url));
-              const original = (release.body || '').replace(/\r\n/g, '\n').split(/^#{1,6}\s+SHA[- ]?256\b/im)[0].trim();
+              const original = (release.body || '').replace(/\r\n/g, '\n')
+                .replace(/<!-- service-gallery:start [a-f0-9]{40} -->[\s\S]*?<!-- service-gallery:end -->/g, '')
+                .split(/^#{1,6}\s+SHA[- ]?256\b/im)[0].trim();
               if (original) {
                 const translations = catalog[release.tag_name];
                 const bullets = items => items?.map(item => '- ' + item).join('\n');
