@@ -9,20 +9,22 @@ A 3D desktop pet that reacts to your keyboard and mouse. Choose a cat, dog, T. r
 ## Download
 
 <!-- latest-release:start -->
-**Latest version [v1.4.1](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.1)**
+**Latest version [v1.4.2](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.2)**
 
 | Platform | Download | Installation |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.4.1-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-Setup-1.4.1-x64.exe) | Run the installer. |
-| macOS 13 or later · Apple Silicon | [Shadow-Com-1.4.1-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-1.4.1-mac-arm64.zip) | Unzip and move the app to Applications. |
-| macOS 13 or later · Intel | [Shadow-Com-1.4.1-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-1.4.1-mac-x64.zip) | Unzip and move the app to Applications. |
-| Ubuntu | [shadow-com_1.4.1_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/shadow-com_1.4.1_amd64.deb) | Install the DEB package. |
+| Windows | [Shadow-Com-Setup-1.4.2-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-Setup-1.4.2-x64.exe) | Run the installer. |
+| macOS 13 or later · Apple Silicon | [Shadow-Com-1.4.2-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-1.4.2-mac-arm64.zip) | Unzip and move the app to Applications. |
+| macOS 13 or later · Intel | [Shadow-Com-1.4.2-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-1.4.2-mac-x64.zip) | Unzip and move the app to Applications. |
+| Ubuntu | [shadow-com_1.4.2_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/shadow-com_1.4.2_amd64.deb) | Install the DEB package. |
 
 ### What’s new
 
-- Open a pet in Placed characters and set Character and equipment mode to Classic (1.3.2) to use the original cat, dog, T. rex and octopus, 11 computer setups and four instruments.
-- Use Classic for one pet and Current for another. Each mode restores its character, equipment and body color when you switch modes or reopen the app.
-- Revised the grips and blade orientations for the knight’s sword and crescent axe. The broad sword face and the axe’s outward-facing curved edge are visible from the default widget camera. Their effects follow the moving edges.
+- The light blade now extends from a metal hilt as a cylindrical beam with a white core. Choose Blade color under Equipment to set the blade and trail color for each pet.
+- Type or move the mouse to ignite and swing the blade. After three idle seconds the blade retracts into its hilt. The next input ignites it again.
+- All eight weapon props track the cursor. The hand and prop adjust together to clear the body. Click to thrust with the spear, raise the shield or fire a shot.
+- The axe rests with its cutting edge facing forward. With the sword or axe, W cuts vertically, A and D horizontally, and Q and E on opposite diagonals. Repeated clicks cycle through the four cuts.
+- The settings window shows the running app version in its footer.
 
 [All releases](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
