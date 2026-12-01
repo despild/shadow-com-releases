@@ -9,20 +9,20 @@ A 3D desktop pet that reacts to your keyboard and mouse. Choose a cat, dog, T. r
 ## Download
 
 <!-- latest-release:start -->
-**Latest version [v1.4.3](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.3)**
+**Latest version [v1.4.4](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.4)**
 
 | Platform | Download | Installation |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.4.3-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-Setup-1.4.3-x64.exe) | Run the installer. |
-| macOS 13 or later · Apple Silicon | [Shadow-Com-1.4.3-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-1.4.3-mac-arm64.zip) | Unzip and move the app to Applications. |
-| macOS 13 or later · Intel | [Shadow-Com-1.4.3-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-1.4.3-mac-x64.zip) | Unzip and move the app to Applications. |
-| Ubuntu | [shadow-com_1.4.3_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/shadow-com_1.4.3_amd64.deb) | Install the DEB package. |
+| Windows | [Shadow-Com-Setup-1.4.4-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.4/Shadow-Com-Setup-1.4.4-x64.exe) | Run the installer. |
+| macOS 13 or later · Apple Silicon | [Shadow-Com-1.4.4-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.4/Shadow-Com-1.4.4-mac-arm64.zip) | Unzip and move the app to Applications. |
+| macOS 13 or later · Intel | [Shadow-Com-1.4.4-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.4/Shadow-Com-1.4.4-mac-x64.zip) | Unzip and move the app to Applications. |
+| Ubuntu | [shadow-com_1.4.4_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.4/shadow-com_1.4.4_amd64.deb) | Install the DEB package. |
 
 ### What’s new
 
-- All ten built-in characters in current mode now change posture with their equipment. They sit at the computer, drums, keyboard and bongos, and stand for weapon props, guitars, basses, wind instruments and vibraphone. The octopus braces on three tentacles.
-- The desk robot now has separate soles, each bound to its own ankle. A gap remains visible between the feet while standing to play or holding a weapon prop.
-- Guitar and bass placement has been adjusted to keep the hands on the strings while standing.
+- In current mode, the cat, dog and T. rex have short, rounded plush-style legs and feet. Their bodies have smoother shading, and a gap is visible between their feet when they stand to play an instrument.
+- The octopus has smoother shading on its mantle and arms. The tips of its resting arms now curve along the floor.
+- Fixed elbow jitter while the idle desk robot polishes its lightsaber hilt.
 
 [All releases](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
