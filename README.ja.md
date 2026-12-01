@@ -9,22 +9,20 @@
 ## ダウンロード
 
 <!-- latest-release:start -->
-**最新バージョン [v1.4.2](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.2)**
+**最新バージョン [v1.4.3](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.3)**
 
 | OS | ダウンロード | インストール方法 |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.4.2-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-Setup-1.4.2-x64.exe) | インストーラーを実行します。 |
-| macOS 13以降 · Apple Silicon | [Shadow-Com-1.4.2-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-1.4.2-mac-arm64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
-| macOS 13以降 · Intel | [Shadow-Com-1.4.2-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-1.4.2-mac-x64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
-| Ubuntu | [shadow-com_1.4.2_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/shadow-com_1.4.2_amd64.deb) | DEBパッケージをインストールします。 |
+| Windows | [Shadow-Com-Setup-1.4.3-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-Setup-1.4.3-x64.exe) | インストーラーを実行します。 |
+| macOS 13以降 · Apple Silicon | [Shadow-Com-1.4.3-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-1.4.3-mac-arm64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
+| macOS 13以降 · Intel | [Shadow-Com-1.4.3-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-1.4.3-mac-x64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
+| Ubuntu | [shadow-com_1.4.3_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/shadow-com_1.4.3_amd64.deb) | DEBパッケージをインストールします。 |
 
 ### このバージョンの変更点
 
-- 光の剣を金属の柄と白い芯のある円筒状の光刃に変更しました。装備の下の「光の剣の色」でキャラクターごとに光刃と残像の色を選べます。
-- キー入力やマウス移動で光の剣が伸びて振られます。入力が3秒間途切れると光刃が柄に収まり、次の入力で再点灯します。
-- 全8種類の武器がカーソルの向きを追い、キャラクターの体を避けるように手と武器の位置が一緒に調整されます。クリックで槍は突き、盾は構え、射撃用の小道具は1発放ちます。
-- 斧は刃を前に向けて持ちます。剣と斧はWで縦斬り、A・Dで横斬り、Q・Eで左右の斜め斬りになります。クリックすると4方向を順に繰り出します。
-- 設定ウィンドウ下部に起動中のアプリのバージョンを表示します。
+- 現行モードの標準キャラクター10種が装備に合わせて姿勢を変えます。パソコン・ドラム・鍵盤・ボンゴでは座り、武器を持つときやギター・ベース・管楽器・ビブラフォンを演奏するときは立ちます。タコは3本の腕で体を支えます。
+- デスクロボットの左右の靴底を分け、それぞれの足首に連動させました。立って演奏するときや武器を持つときに、両足の間にすき間が見えます。
+- 立って演奏するときも指が弦に届くように、ギターとベースの位置を調整しました。
 
 [すべてのリリースを見る](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
