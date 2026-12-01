@@ -69,5 +69,22 @@
       "キャラクターごとにクラシックと現行モードを選べます。モード切り替え後やアプリの再起動後も、各モードのキャラクター、装備、体の色が復元されます。",
       "騎士の剣と三日月の斧の持ち方と刃の向きを調整しました。標準の視点から剣の広い面と斧の外側の曲線が見え、エフェクトは動く刃先をたどります。"
     ]
+  },
+  "v1.4.2": {
+    "ko": [
+      "광선검을 금속 손잡이와 흰 중심을 가진 원통형 빛날로 바꿨습니다. 장비 아래 광선검 색상에서 캐릭터별 빛날과 잔상의 색을 선택할 수 있습니다.",
+      "키를 누르거나 마우스를 움직이면 광선검이 켜지며 휘둘러집니다. 입력이 3초 동안 없으면 빛날이 손잡이로 들어가고, 다음 입력에 다시 켜집니다.",
+      "무기 8종이 커서 방향을 따라갑니다. 클릭하면 검과 도끼는 휘두르고, 창은 찌르고, 방패는 막고, 발사형 소품은 커서 쪽으로 한 발씩 발사합니다."
+    ],
+    "en": [
+      "The light blade now extends from a metal hilt as a cylindrical beam with a white core. Choose Blade color under Equipment to set the blade and trail color for each pet.",
+      "Type or move the mouse to ignite and swing the blade. After three idle seconds the blade retracts into its hilt. The next input ignites it again.",
+      "All eight weapon props track the cursor. Click to swing a sword or axe, thrust with the spear, raise the shield or fire a shot toward the cursor."
+    ],
+    "ja": [
+      "光の剣を金属の柄と白い芯のある円筒状の光刃に変更しました。装備の下の「光の剣の色」でキャラクターごとに光刃と残像の色を選べます。",
+      "キー入力やマウス移動で光の剣が伸びて振られます。入力が3秒間途切れると光刃が柄に収まり、次の入力で再点灯します。",
+      "全8種類の武器がカーソルの向きを追います。クリックすると剣や斧は振り、槍は突き、盾は構え、射撃用の小道具はカーソルの方向に1発放ちます。"
+    ]
   }
 }
