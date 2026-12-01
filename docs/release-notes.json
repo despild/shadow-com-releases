@@ -74,17 +74,23 @@
     "ko": [
       "광선검을 금속 손잡이와 흰 중심을 가진 원통형 빛날로 바꿨습니다. 장비 아래 광선검 색상에서 캐릭터별 빛날과 잔상의 색을 선택할 수 있습니다.",
       "키를 누르거나 마우스를 움직이면 광선검이 켜지며 휘둘러집니다. 입력이 3초 동안 없으면 빛날이 손잡이로 들어가고, 다음 입력에 다시 켜집니다.",
-      "무기 8종이 커서 방향을 따라갑니다. 클릭하면 검과 도끼는 휘두르고, 창은 찌르고, 방패는 막고, 발사형 소품은 커서 쪽으로 한 발씩 발사합니다."
+      "무기 8종이 커서를 따라가며 캐릭터의 몸을 피하도록 손과 무기 위치를 함께 조정합니다. 클릭하면 창은 찌르고, 방패는 막고, 발사형 소품은 한 발씩 발사합니다.",
+      "도끼는 날을 앞으로 향해 쥡니다. 검과 도끼는 W로 세로, A·D로 가로, Q·E로 좌우 대각선 베기를 합니다. 클릭을 반복하면 네 방향이 차례로 이어집니다.",
+      "설정 창 하단에 실행 중인 앱의 버전을 표시합니다."
     ],
     "en": [
       "The light blade now extends from a metal hilt as a cylindrical beam with a white core. Choose Blade color under Equipment to set the blade and trail color for each pet.",
       "Type or move the mouse to ignite and swing the blade. After three idle seconds the blade retracts into its hilt. The next input ignites it again.",
-      "All eight weapon props track the cursor. Click to swing a sword or axe, thrust with the spear, raise the shield or fire a shot toward the cursor."
+      "All eight weapon props track the cursor. The hand and prop adjust together to clear the body. Click to thrust with the spear, raise the shield or fire a shot.",
+      "The axe rests with its cutting edge facing forward. With the sword or axe, W cuts vertically, A and D horizontally, and Q and E on opposite diagonals. Repeated clicks cycle through the four cuts.",
+      "The settings window shows the running app version in its footer."
     ],
     "ja": [
       "光の剣を金属の柄と白い芯のある円筒状の光刃に変更しました。装備の下の「光の剣の色」でキャラクターごとに光刃と残像の色を選べます。",
       "キー入力やマウス移動で光の剣が伸びて振られます。入力が3秒間途切れると光刃が柄に収まり、次の入力で再点灯します。",
-      "全8種類の武器がカーソルの向きを追います。クリックすると剣や斧は振り、槍は突き、盾は構え、射撃用の小道具はカーソルの方向に1発放ちます。"
+      "全8種類の武器がカーソルの向きを追い、キャラクターの体を避けるように手と武器の位置が一緒に調整されます。クリックで槍は突き、盾は構え、射撃用の小道具は1発放ちます。",
+      "斧は刃を前に向けて持ちます。剣と斧はWで縦斬り、A・Dで横斬り、Q・Eで左右の斜め斬りになります。クリックすると4方向を順に繰り出します。",
+      "設定ウィンドウ下部に起動中のアプリのバージョンを表示します。"
     ]
   }
 }
