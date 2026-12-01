@@ -9,20 +9,22 @@
 ## ダウンロード
 
 <!-- latest-release:start -->
-**最新バージョン [v1.4.1](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.1)**
+**最新バージョン [v1.4.2](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.2)**
 
 | OS | ダウンロード | インストール方法 |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.4.1-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-Setup-1.4.1-x64.exe) | インストーラーを実行します。 |
-| macOS 13以降 · Apple Silicon | [Shadow-Com-1.4.1-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-1.4.1-mac-arm64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
-| macOS 13以降 · Intel | [Shadow-Com-1.4.1-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-1.4.1-mac-x64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
-| Ubuntu | [shadow-com_1.4.1_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/shadow-com_1.4.1_amd64.deb) | DEBパッケージをインストールします。 |
+| Windows | [Shadow-Com-Setup-1.4.2-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-Setup-1.4.2-x64.exe) | インストーラーを実行します。 |
+| macOS 13以降 · Apple Silicon | [Shadow-Com-1.4.2-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-1.4.2-mac-arm64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
+| macOS 13以降 · Intel | [Shadow-Com-1.4.2-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-1.4.2-mac-x64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
+| Ubuntu | [shadow-com_1.4.2_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/shadow-com_1.4.2_amd64.deb) | DEBパッケージをインストールします。 |
 
 ### このバージョンの変更点
 
-- 配置したキャラクターから1体を選び、キャラクターと装備のモードを「クラシック (1.3.2)」にすると、初期のネコ・イヌ・ティラノ・タコと、11種類のパソコン、4種類の楽器が使えます。
-- キャラクターごとにクラシックと現行モードを選べます。モード切り替え後やアプリの再起動後も、各モードのキャラクター、装備、体の色が復元されます。
-- 騎士の剣と三日月の斧の持ち方と刃の向きを調整しました。標準の視点から剣の広い面と斧の外側の曲線が見え、エフェクトは動く刃先をたどります。
+- 光の剣を金属の柄と白い芯のある円筒状の光刃に変更しました。装備の下の「光の剣の色」でキャラクターごとに光刃と残像の色を選べます。
+- キー入力やマウス移動で光の剣が伸びて振られます。入力が3秒間途切れると光刃が柄に収まり、次の入力で再点灯します。
+- 全8種類の武器がカーソルの向きを追い、キャラクターの体を避けるように手と武器の位置が一緒に調整されます。クリックで槍は突き、盾は構え、射撃用の小道具は1発放ちます。
+- 斧は刃を前に向けて持ちます。剣と斧はWで縦斬り、A・Dで横斬り、Q・Eで左右の斜め斬りになります。クリックすると4方向を順に繰り出します。
+- 設定ウィンドウ下部に起動中のアプリのバージョンを表示します。
 
 [すべてのリリースを見る](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
