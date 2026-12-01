@@ -9,20 +9,20 @@
 ## ダウンロード
 
 <!-- latest-release:start -->
-**最新バージョン [v1.4.3](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.3)**
+**最新バージョン [v1.4.4](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.4)**
 
 | OS | ダウンロード | インストール方法 |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.4.3-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-Setup-1.4.3-x64.exe) | インストーラーを実行します。 |
-| macOS 13以降 · Apple Silicon | [Shadow-Com-1.4.3-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-1.4.3-mac-arm64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
-| macOS 13以降 · Intel | [Shadow-Com-1.4.3-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-1.4.3-mac-x64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
-| Ubuntu | [shadow-com_1.4.3_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/shadow-com_1.4.3_amd64.deb) | DEBパッケージをインストールします。 |
+| Windows | [Shadow-Com-Setup-1.4.4-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.4/Shadow-Com-Setup-1.4.4-x64.exe) | インストーラーを実行します。 |
+| macOS 13以降 · Apple Silicon | [Shadow-Com-1.4.4-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.4/Shadow-Com-1.4.4-mac-arm64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
+| macOS 13以降 · Intel | [Shadow-Com-1.4.4-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.4/Shadow-Com-1.4.4-mac-x64.zip) | ZIPを展開し、アプリをアプリケーションフォルダに移動します。 |
+| Ubuntu | [shadow-com_1.4.4_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.4/shadow-com_1.4.4_amd64.deb) | DEBパッケージをインストールします。 |
 
 ### このバージョンの変更点
 
-- 現行モードの標準キャラクター10種が装備に合わせて姿勢を変えます。パソコン・ドラム・鍵盤・ボンゴでは座り、武器を持つときやギター・ベース・管楽器・ビブラフォンを演奏するときは立ちます。タコは3本の腕で体を支えます。
-- デスクロボットの左右の靴底を分け、それぞれの足首に連動させました。立って演奏するときや武器を持つときに、両足の間にすき間が見えます。
-- 立って演奏するときも指が弦に届くように、ギターとベースの位置を調整しました。
+- 現行モードのネコ・イヌ・ティラノの脚と足先を、ぬいぐるみのように短く丸い形にしました。体の陰影を滑らかにし、立って演奏するときは両足の間にすき間が見えるようにしました。
+- タコの頭と腕の陰影を滑らかにしました。使っていない腕の先は床に沿って緩やかに曲がります。
+- デスクロボットが待機中にライトセーバーの柄を手入れするとき、肘が小刻みに震える問題を修正しました。
 
 [すべてのリリースを見る](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
