@@ -9,20 +9,22 @@
 ## 다운로드
 
 <!-- latest-release:start -->
-**최신 버전 [v1.4.1](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.1)**
+**최신 버전 [v1.4.2](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.2)**
 
 | 운영체제 | 설치 파일 | 설치 방법 |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.4.1-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-Setup-1.4.1-x64.exe) | 설치 프로그램을 실행하세요. |
-| macOS 13 이상 · Apple Silicon | [Shadow-Com-1.4.1-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-1.4.1-mac-arm64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
-| macOS 13 이상 · Intel | [Shadow-Com-1.4.1-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/Shadow-Com-1.4.1-mac-x64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
-| Ubuntu | [shadow-com_1.4.1_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.1/shadow-com_1.4.1_amd64.deb) | DEB 패키지를 설치하세요. |
+| Windows | [Shadow-Com-Setup-1.4.2-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-Setup-1.4.2-x64.exe) | 설치 프로그램을 실행하세요. |
+| macOS 13 이상 · Apple Silicon | [Shadow-Com-1.4.2-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-1.4.2-mac-arm64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
+| macOS 13 이상 · Intel | [Shadow-Com-1.4.2-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-1.4.2-mac-x64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
+| Ubuntu | [shadow-com_1.4.2_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/shadow-com_1.4.2_amd64.deb) | DEB 패키지를 설치하세요. |
 
 ### 이번 버전의 변경 사항
 
-- 배치한 캐릭터에서 캐릭터를 고른 뒤 캐릭터와 장비 모드를 ‘클래식 (1.3.2)’으로 바꾸면 원래의 고양이·강아지·티라노·문어, 컴퓨터 11종, 악기 4종을 다시 사용할 수 있습니다.
-- 캐릭터별로 현재 모드와 클래식 모드를 함께 사용할 수 있습니다. 각 모드에서 선택한 캐릭터, 장비와 몸 색상은 모드를 바꾸거나 앱을 다시 열어도 복원됩니다.
-- 기사의 검과 초승달 도끼의 손잡이와 날 방향을 조정했습니다. 위젯의 기본 시점에서도 검의 넓은 면과 도끼의 바깥쪽 곡선 날이 보이고, 공격 효과가 움직이는 날끝을 따라갑니다.
+- 광선검을 금속 손잡이와 흰 중심을 가진 원통형 빛날로 바꿨습니다. 장비 아래 광선검 색상에서 캐릭터별 빛날과 잔상의 색을 선택할 수 있습니다.
+- 키를 누르거나 마우스를 움직이면 광선검이 켜지며 휘둘러집니다. 입력이 3초 동안 없으면 빛날이 손잡이로 들어가고, 다음 입력에 다시 켜집니다.
+- 무기 8종이 커서를 따라가며 캐릭터의 몸을 피하도록 손과 무기 위치를 함께 조정합니다. 클릭하면 창은 찌르고, 방패는 막고, 발사형 소품은 한 발씩 발사합니다.
+- 도끼는 날을 앞으로 향해 쥡니다. 검과 도끼는 W로 세로, A·D로 가로, Q·E로 좌우 대각선 베기를 합니다. 클릭을 반복하면 네 방향이 차례로 이어집니다.
+- 설정 창 하단에 실행 중인 앱의 버전을 표시합니다.
 
 [모든 릴리스 보기](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
