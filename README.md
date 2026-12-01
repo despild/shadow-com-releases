@@ -9,20 +9,20 @@
 ## 다운로드
 
 <!-- latest-release:start -->
-**최신 버전 [v1.4.3](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.3)**
+**최신 버전 [v1.4.4](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.4)**
 
 | 운영체제 | 설치 파일 | 설치 방법 |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.4.3-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-Setup-1.4.3-x64.exe) | 설치 프로그램을 실행하세요. |
-| macOS 13 이상 · Apple Silicon | [Shadow-Com-1.4.3-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-1.4.3-mac-arm64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
-| macOS 13 이상 · Intel | [Shadow-Com-1.4.3-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-1.4.3-mac-x64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
-| Ubuntu | [shadow-com_1.4.3_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/shadow-com_1.4.3_amd64.deb) | DEB 패키지를 설치하세요. |
+| Windows | [Shadow-Com-Setup-1.4.4-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.4/Shadow-Com-Setup-1.4.4-x64.exe) | 설치 프로그램을 실행하세요. |
+| macOS 13 이상 · Apple Silicon | [Shadow-Com-1.4.4-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.4/Shadow-Com-1.4.4-mac-arm64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
+| macOS 13 이상 · Intel | [Shadow-Com-1.4.4-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.4/Shadow-Com-1.4.4-mac-x64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
+| Ubuntu | [shadow-com_1.4.4_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.4/shadow-com_1.4.4_amd64.deb) | DEB 패키지를 설치하세요. |
 
 ### 이번 버전의 변경 사항
 
-- 현재 모드의 기본 캐릭터 10종이 장비에 맞게 자세를 바꿉니다. 컴퓨터·드럼·건반·봉고에는 앉고, 무기를 들거나 기타·베이스·관악기·비브라폰을 연주할 때는 일어섭니다. 문어는 세 촉수로 몸을 받칩니다.
-- 데스크 로봇의 좌우 밑창을 분리하고 신발을 각각의 발목에 연결했습니다. 서서 연주하거나 무기를 들 때 두 발 사이에 간격이 보입니다.
-- 서서 연주할 때 손이 현에 닿도록 기타와 베이스의 위치를 조정했습니다.
+- 현재 모드의 고양이·강아지·티라노에 봉제인형처럼 짧고 둥근 다리와 발을 적용했습니다. 몸 표면을 부드럽게 다듬고, 서서 연주할 때 양발 사이에 간격이 보이도록 했습니다.
+- 문어의 머리와 촉수 표면을 부드럽게 다듬고, 쉬는 촉수 끝이 바닥을 따라 휘도록 했습니다.
+- 데스크 로봇이 대기 중 광선검 손잡이를 손질할 때 팔꿈치가 떨리던 현상을 수정했습니다.
 
 [모든 릴리스 보기](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
