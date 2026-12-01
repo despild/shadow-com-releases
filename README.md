@@ -9,22 +9,20 @@
 ## 다운로드
 
 <!-- latest-release:start -->
-**최신 버전 [v1.4.2](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.2)**
+**최신 버전 [v1.4.3](https://github.com/despild/shadow-com-releases/releases/tag/v1.4.3)**
 
 | 운영체제 | 설치 파일 | 설치 방법 |
 | --- | --- | --- |
-| Windows | [Shadow-Com-Setup-1.4.2-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-Setup-1.4.2-x64.exe) | 설치 프로그램을 실행하세요. |
-| macOS 13 이상 · Apple Silicon | [Shadow-Com-1.4.2-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-1.4.2-mac-arm64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
-| macOS 13 이상 · Intel | [Shadow-Com-1.4.2-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/Shadow-Com-1.4.2-mac-x64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
-| Ubuntu | [shadow-com_1.4.2_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.2/shadow-com_1.4.2_amd64.deb) | DEB 패키지를 설치하세요. |
+| Windows | [Shadow-Com-Setup-1.4.3-x64.exe](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-Setup-1.4.3-x64.exe) | 설치 프로그램을 실행하세요. |
+| macOS 13 이상 · Apple Silicon | [Shadow-Com-1.4.3-mac-arm64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-1.4.3-mac-arm64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
+| macOS 13 이상 · Intel | [Shadow-Com-1.4.3-mac-x64.zip](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/Shadow-Com-1.4.3-mac-x64.zip) | ZIP을 풀고 앱을 응용 프로그램 폴더로 옮기세요. |
+| Ubuntu | [shadow-com_1.4.3_amd64.deb](https://github.com/despild/shadow-com-releases/releases/download/v1.4.3/shadow-com_1.4.3_amd64.deb) | DEB 패키지를 설치하세요. |
 
 ### 이번 버전의 변경 사항
 
-- 광선검을 금속 손잡이와 흰 중심을 가진 원통형 빛날로 바꿨습니다. 장비 아래 광선검 색상에서 캐릭터별 빛날과 잔상의 색을 선택할 수 있습니다.
-- 키를 누르거나 마우스를 움직이면 광선검이 켜지며 휘둘러집니다. 입력이 3초 동안 없으면 빛날이 손잡이로 들어가고, 다음 입력에 다시 켜집니다.
-- 무기 8종이 커서를 따라가며 캐릭터의 몸을 피하도록 손과 무기 위치를 함께 조정합니다. 클릭하면 창은 찌르고, 방패는 막고, 발사형 소품은 한 발씩 발사합니다.
-- 도끼는 날을 앞으로 향해 쥡니다. 검과 도끼는 W로 세로, A·D로 가로, Q·E로 좌우 대각선 베기를 합니다. 클릭을 반복하면 네 방향이 차례로 이어집니다.
-- 설정 창 하단에 실행 중인 앱의 버전을 표시합니다.
+- 현재 모드의 기본 캐릭터 10종이 장비에 맞게 자세를 바꿉니다. 컴퓨터·드럼·건반·봉고에는 앉고, 무기를 들거나 기타·베이스·관악기·비브라폰을 연주할 때는 일어섭니다. 문어는 세 촉수로 몸을 받칩니다.
+- 데스크 로봇의 좌우 밑창을 분리하고 신발을 각각의 발목에 연결했습니다. 서서 연주하거나 무기를 들 때 두 발 사이에 간격이 보입니다.
+- 서서 연주할 때 손이 현에 닿도록 기타와 베이스의 위치를 조정했습니다.
 
 [모든 릴리스 보기](https://github.com/despild/shadow-com-releases/releases)
 <!-- latest-release:end -->
