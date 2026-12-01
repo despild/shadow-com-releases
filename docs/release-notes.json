@@ -92,5 +92,22 @@
       "斧は刃を前に向けて持ちます。剣と斧はWで縦斬り、A・Dで横斬り、Q・Eで左右の斜め斬りになります。クリックすると4方向を順に繰り出します。",
       "設定ウィンドウ下部に起動中のアプリのバージョンを表示します。"
     ]
+  },
+  "v1.4.3": {
+    "ko": [
+      "현재 모드의 기본 캐릭터 10종이 장비에 맞게 자세를 바꿉니다. 컴퓨터·드럼·건반·봉고에는 앉고, 무기를 들거나 기타·베이스·관악기·비브라폰을 연주할 때는 일어섭니다. 문어는 세 촉수로 몸을 받칩니다.",
+      "데스크 로봇의 좌우 밑창을 분리하고 신발을 각각의 발목에 연결했습니다. 서서 연주하거나 무기를 들 때 두 발 사이에 간격이 보입니다.",
+      "서서 연주할 때 손이 현에 닿도록 기타와 베이스의 위치를 조정했습니다."
+    ],
+    "en": [
+      "All ten built-in characters in current mode now change posture with their equipment. They sit at the computer, drums, keyboard and bongos, and stand for weapon props, guitars, basses, wind instruments and vibraphone. The octopus braces on three tentacles.",
+      "The desk robot now has separate soles, each bound to its own ankle. A gap remains visible between the feet while standing to play or holding a weapon prop.",
+      "Guitar and bass placement has been adjusted to keep the hands on the strings while standing."
+    ],
+    "ja": [
+      "現行モードの標準キャラクター10種が装備に合わせて姿勢を変えます。パソコン・ドラム・鍵盤・ボンゴでは座り、武器を持つときやギター・ベース・管楽器・ビブラフォンを演奏するときは立ちます。タコは3本の腕で体を支えます。",
+      "デスクロボットの左右の靴底を分け、それぞれの足首に連動させました。立って演奏するときや武器を持つときに、両足の間にすき間が見えます。",
+      "立って演奏するときも指が弦に届くように、ギターとベースの位置を調整しました。"
+    ]
   }
 }
