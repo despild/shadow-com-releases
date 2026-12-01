@@ -109,5 +109,22 @@
       "デスクロボットの左右の靴底を分け、それぞれの足首に連動させました。立って演奏するときや武器を持つときに、両足の間にすき間が見えます。",
       "立って演奏するときも指が弦に届くように、ギターとベースの位置を調整しました。"
     ]
+  },
+  "v1.4.4": {
+    "ko": [
+      "현재 모드의 고양이·강아지·티라노에 봉제인형처럼 짧고 둥근 다리와 발을 적용했습니다. 몸 표면을 부드럽게 다듬고, 서서 연주할 때 양발 사이에 간격이 보이도록 했습니다.",
+      "문어의 머리와 촉수 표면을 부드럽게 다듬고, 쉬는 촉수 끝이 바닥을 따라 휘도록 했습니다.",
+      "데스크 로봇이 대기 중 광선검 손잡이를 손질할 때 팔꿈치가 떨리던 현상을 수정했습니다."
+    ],
+    "en": [
+      "In current mode, the cat, dog and T. rex have short, rounded plush-style legs and feet. Their bodies have smoother shading, and a gap is visible between their feet when they stand to play an instrument.",
+      "The octopus has smoother shading on its mantle and arms. The tips of its resting arms now curve along the floor.",
+      "Fixed elbow jitter while the idle desk robot polishes its lightsaber hilt."
+    ],
+    "ja": [
+      "現行モードのネコ・イヌ・ティラノの脚と足先を、ぬいぐるみのように短く丸い形にしました。体の陰影を滑らかにし、立って演奏するときは両足の間にすき間が見えるようにしました。",
+      "タコの頭と腕の陰影を滑らかにしました。使っていない腕の先は床に沿って緩やかに曲がります。",
+      "デスクロボットが待機中にライトセーバーの柄を手入れするとき、肘が小刻みに震える問題を修正しました。"
+    ]
   }
 }
